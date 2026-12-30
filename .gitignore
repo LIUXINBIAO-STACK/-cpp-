@@ -1,4 +1,18 @@
-*.exe
-*.o
-*.out
-.vscode/
+# 白名单模式：只保留 C++ 代码文件与「实验与作业」PDF
+# 1. 先忽略所有文件
+*
+
+# 2. 保留所有目录，使 git 能进入子目录匹配
+!*/
+
+# 3. 保留代码文件
+!*.cpp
+!*.h
+!*.hpp
+
+# 4. 保留标题为「实验与作业：xxx」的 PDF
+!实验与作业*.pdf
+
+# 5. 保留 README 与 .gitignore 本身
+!README.md
+!.gitignore
