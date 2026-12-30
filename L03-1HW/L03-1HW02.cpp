@@ -14,8 +14,8 @@ int main()
     int count;  // 桶的数量
     std::cin >> h >> r;
 /********** Begin *********/
-double volume = M_PI * r * r * h / 1000.0; // 计算圆柱体积，单位升
-count =ceil(20/volume);
+    double v = 3.14159 * r * r * h;    // 桶体积 (cm3)
+    count = (int)ceil(20000.0 / v);    // 20 升 = 20000 cm3，向上取整
 /********** End **********/
      std::cout << count << '\n';
 }
